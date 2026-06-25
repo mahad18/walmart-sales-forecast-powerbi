@@ -1,3 +1,4 @@
+
 # Walmart Sales Forecasting — Power BI Dashboard
 
 An interactive Power BI dashboard analyzing Walmart sales performance, seasonal trends, and a 12-week forward sales forecast.
@@ -38,3 +39,4 @@ A 3-page interactive report built in Power BI Desktop:
 ## Author
 
 Built as part of self-directed learning in data analysis and business intelligence.
+
